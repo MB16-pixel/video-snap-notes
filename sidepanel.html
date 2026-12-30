@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Video Snap & Notes</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header class="toolbar no-print">
+    <div class="title-row">
+      <h1>Video Notes</h1>
+      <span class="shortcut-badge" title="Keyboard Shortcut">Alt + S</span>
+    </div>
+    <div class="actions-row">
+      <button id="snapBtn" class="btn primary">📸 Snap Video</button>
+      <button id="exportPngBtn" class="btn secondary">Export PNG</button>
+      <button id="exportPdfBtn" class="btn secondary">Export PDF</button>
+      <button id="clearBtn" class="btn danger" title="Clear all">🗑️</button>
+    </div>
+    <div id="statusMsg" class="status"></div>
+  </header>
+
+  <main id="notesContainer" class="notes-list">
+    <div class="empty-state">
+      Press <strong>Snap Video</strong> or <strong>Alt + S</strong> while watching a video to capture a frame and add notes.
+    </div>
+  </main>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
